@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Successful | E-Learning</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('picture.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        color: #f0f8ff;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+        background: rgba(0, 0, 0, 0.6);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .nav-logo {
+        color: #f0f8ff;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .nav-links a {
+        color: #f0f8ff;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .nav-links a:hover {
+        text-decoration: underline;
+    }
+
+    .success-wrapper {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .success-card {
+        background: rgba(0, 0, 0, 0.65); /* Dark overlay */
+        padding: 50px 40px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        max-width: 600px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .success-card h1 {
+        font-size: 2.5em;
+        color: #FFD700; /* Gold-ish color for heading */
+        margin-bottom: 20px;
+    }
+
+    .success-card p {
+        font-size: 1.2em;
+        margin-bottom: 40px;
+        color: #f0f8ff;
+    }
+
+    .success-card img {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 20px;
+    }
+
+    .btn-continue {
+        display: inline-block;
+        padding: 15px 40px;
+        background: #0077ff;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 30px;
+        transition: all 0.3s;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-continue:hover {
+        background: #005bbb;
+        transform: translateY(-2px);
+    }
+
+    footer {
+        background: rgba(0, 0, 0, 0.6);
+        color: #f0f8ff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+        font-size: 0.95em;
+    }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">E-Learning</div>
+    <div class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="success-wrapper">
+    <div class="success-card">
+        <img src="yess.gif" alt="Congratulations">
+        <h1>Registration Successful!</h1>
+        <p>Welcome to our course learning platform. Start exploring your courses and enhance your skills!</p>
+        <a href="courses.html" class="btn-continue">Go to Courses</a>
+    </div>
+</div>
+
+<footer>
+    <div>E-Learning Platform © 2025</div>
+    <div>Contact: info@elearning.com</div>
+</footer>
+
+</body>
+</html>

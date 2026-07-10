@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Learning Platform</title>
+
+<style>
+body {
+    background-image: url('picture.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    color: #f0f8ff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #f0f8ff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+header {
+    background: rgba(50, 50, 50, 0.55);
+    color: #F5F8FA;
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* HERO FORM */
+.hero-form input,
+.hero-form select,
+.hero-form button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+.hero-form button {
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #f0f8ff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+/* COURSES GRID */
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* COURSE CARD */
+.course-card {
+    background: rgba(250, 250, 250, 0.7);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #000;
+}
+
+/* ALTERNATE DARK METALLIC CARDS */
+.courses>a:nth-child(odd) .course-card,
+.courses>div:nth-child(odd) {
+    background: rgba(72, 79, 85, 0.6);
+    color: #F5F8FA;
+}
+
+/* CARD IMAGE */
+.course-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* HOVER */
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 10px 22px rgba(0, 0, 0, 0.25);
+}
+
+/* LINKS */
+a.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* FEATURES */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.feature-card {
+    background: rgba(250,250,250,0.85);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    color: #000;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(0, 0, 0, 0.6);
+    color: #f0f8ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 0.95em;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">E-Learning</div>
+    <div class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="course-plan.html">Course Plan</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <h1>Start Your Free Online Course</h1>
+    <p>Learn coding, design, and more anytime, anywhere!</p>
+    <!-- Updated Form: redirects to regsuccess.html -->
+    <form class="hero-form" onsubmit="event.preventDefault(); window.location='regsuccess.html';">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <select>
+            <option>Web Development</option>
+            <option>Graphic Designing</option>
+            <option>Computer Basics</option>
+            <option>Python Programming</option>
+            <option>Data Science</option>
+            <option>Mobile App Development</option>
+            <option>Cybersecurity Basics</option>
+        </select>
+        <button type="submit">Register Now</button>
+    </form>
+</header>
+
+<section class="section">
+<h2>Our Courses</h2>
+
+<div class="courses">
+
+<a href="web-development.html" class="card-link">
+<div class="course-card">
+<img src="webpic.jpg" alt="Web Development">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript for modern websites.</p>
+<p><strong>Duration:</strong> 4 weeks | <strong>Level:</strong> Beginner</p>
+</div>
+</a>
+
+<a href="graphic-design.html" class="card-link">
+<div class="course-card">
+<img src="graphicpic.jpg" alt="Graphic Designing">
+<h3>Graphic Designing</h3>
+<p>Canva, Photoshop & design principles.</p>
+<p><strong>Duration:</strong> 3 weeks | <strong>Level:</strong> Beginner</p>
+</div>
+</a>
+
+<a href="computer-basics.html" class="card-link">
+<div class="course-card">
+<img src="computer.jpg" alt="Computer Basics">
+<h3>Computer Basics</h3>
+<p>MS Word, Excel, PowerPoint & essentials.</p>
+<p><strong>Duration:</strong> 2 weeks | <strong>Level:</strong> Beginner</p>
+</div>
+</a>
+
+<a href="python-programming.html" class="card-link">
+<div class="course-card">
+<img src="pythonpic.jpg" alt="Python Programming">
+<h3>Python Programming</h3>
+<p>Python basics, loops, projects.</p>
+<p><strong>Duration:</strong> 5 weeks | <strong>Level:</strong> Beginner</p>
+</div>
+</a>
+
+<div class="course-card">
+<img src="datapic.jpg" alt="Data Science">
+<h3>Data Science</h3>
+<p>Pandas, NumPy, visualization & projects.</p>
+<p><strong>Duration:</strong> 6 weeks | <strong>Level:</strong> Intermediate</p>
+</div>
+
+<div class="course-card">
+<img src="mobilepic.jpg" alt="Mobile Development">
+<h3>Mobile App Development</h3>
+<p>React Native, UI, deployment.</p>
+<p><strong>Duration:</strong> 6 weeks | <strong>Level:</strong> Intermediate</p>
+</div>
+
+<div class="course-card">
+<img src="cyberpic.jpg" alt="Cybersecurity">
+<h3>Cybersecurity Basics</h3>
+<p>Network security, threats, ethics.</p>
+<p><strong>Duration:</strong> 4 weeks | <strong>Level:</strong> Beginner</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div>E-Learning Platform © 2025</div>
+<div>Contact: info@elearning.com</div>
+</footer>
+
+</body>
+</html>

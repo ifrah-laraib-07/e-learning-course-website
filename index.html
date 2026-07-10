@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | E-Learning</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('picture.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.6);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    color: #f0f8ff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #f0f8ff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #87cefa, #4682B4);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+/* Centered Home Button */
+.home-btn-container {
+    text-align: center;
+    margin: 50px 0; /* space above and below */
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #e0f0ff; /* light blue */
+    color: #0077ff; /* text color */
+    font-weight: bold;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.home-btn:hover {
+    background: #ffffff; /* lighter on hover */
+    color: #004bb5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">E-Learning</div>
+    <div class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <h1>Start Your Free Online Course</h1>
+    <p>Learn coding, design, and more anytime, anywhere!</p>
+</header>
+<div class="home-btn-container">
+    <a href="main.html" class="home-btn">Back to Home</a>
+</div>
+
+
+</body>
+</html>

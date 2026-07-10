@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Plan | E-Learning</title>
+
+    <style>
+        body {
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #f0f8ff;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section */
+        .section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            color: #FFD700;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Course Plan Grid */
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* Plan Card */
+        .plan-card {
+            background: rgba(72, 79, 85, 0.6);
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .plan-card h3 {
+            color: #FFD700;
+            margin: 15px 0;
+        }
+
+        .plan-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .plan-card ul li {
+            padding: 8px 0;
+            color: #f0f8ff;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .plan-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        /* Plan Card Images */
+        .plan-img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Back Button */
+        .back-btn-container {
+            text-align: center;
+            margin: 60px 0 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: rgba(72, 79, 85, 0.6);
+            color: #f0f8ff;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .back-btn:hover {
+            background: rgba(72, 79, 85, 0.8);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="course-plan.html">Course Plan</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Course Plan Section -->
+    <section class="section">
+        <h2>Our Course Plan</h2>
+
+        <div class="plan-grid">
+
+            <div class="plan-card">
+                <img src="web2.jpg" alt="Web Development" class="plan-img">
+                <h3>Web Development</h3>
+                <ul>
+                    <li>Duration: 4 Weeks</li>
+                    <li>Level: Beginner</li>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>Final Website Project</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <img src="python2.jpg" alt="Python Programming" class="plan-img">
+                <h3>Python Programming</h3>
+                <ul>
+                    <li>Duration: 5 Weeks</li>
+                    <li>Level: Beginner</li>
+                    <li>Loops, Functions, OOP</li>
+                    <li>Mini Projects</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <img src="graphic2.jpg" alt="Graphic Designing" class="plan-img">
+                <h3>Graphic Designing</h3>
+                <ul>
+                    <li>Duration: 3 Weeks</li>
+                    <li>Level: Beginner</li>
+                    <li>Canva & Photoshop</li>
+                    <li>Design Principles</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <img src="data2.jpg" alt="Data Science" class="plan-img">
+                <h3>Data Science</h3>
+                <ul>
+                    <li>Duration: 6 Weeks</li>
+                    <li>Level: Intermediate</li>
+                    <li>Pandas, NumPy</li>
+                    <li>Real Data Projects</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <img src="mobile2.jpg" alt="Mobile App Development" class="plan-img">
+                <h3>Mobile App Development</h3>
+                <ul>
+                    <li>Duration: 6 Weeks</li>
+                    <li>Level: Intermediate</li>
+                    <li>React Native</li>
+                    <li>App Deployment</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <img src="cyber2.jpg" alt="Cybersecurity Basics" class="plan-img">
+                <h3>Cybersecurity Basics</h3>
+                <ul>
+                    <li>Duration: 4 Weeks</li>
+                    <li>Level: Beginner</li>
+                    <li>Network Security</li>
+                    <li>Ethical Hacking Intro</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Back Button -->
+    <div class="back-btn-container">
+        <a href="courses.html" class="back-btn">← Back to Courses</a>
+    </div>
+
+</body>
+
+</html>

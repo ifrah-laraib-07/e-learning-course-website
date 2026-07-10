@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | E-Learning</title>
+    <style>
+        body {
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            max-width: 500px;
+            margin: 80px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0077ff;
+        }
+
+        input,
+        select,
+        button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+
+        button {
+            background-color: #0077ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #005bbb;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="course-plan.html">Course Plan</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+ <!-- Registration Section -->
+<section class="section">
+    <h2>Register for a Course</h2>
+    <form id="registrationForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <select id="course" required>
+            <option value="" disabled selected>Select Course</option>
+            <option>Web Development</option>
+            <option>Graphic Designing</option>
+            <option>Computer Basics</option>
+            <option>Python Programming</option>
+            <option>Data Science</option>
+            <option>Mobile App Development</option>
+            <option>Cybersecurity Basics</option>
+        </select>
+        <button type="submit">Register Now</button>
+    </form>
+</section>
+
+<script>
+// Connect registration form to redirect
+document.getElementById('registrationForm').addEventListener('submit', function(e){
+    e.preventDefault(); // Prevent page reload
+    // Optionally, you can validate inputs here
+    window.location.href = 'regsuccess.html'; // Redirect to success page
+});
+</script>
+
+    <!-- JavaScript for Alert -->
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function (e) {
+            e.preventDefault(); // Prevent form submission
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const course = document.getElementById('course').value;
+
+            if (!name || !email || !course) {
+                alert("⚠️ Please fill in all fields!");
+                return;
+            }
+
+            alert(`✅ Registration Successful!\n\nName: ${name}\nEmail: ${email}\nCourse: ${course}`);
+
+            // Optional: reset form
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | E-Learning</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: none;
+        }
+
+        /* Section */
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+
+        /* Features grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #ffffff, #e0f7fa);
+            padding: 25px 20px;
+            border-radius: 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+            color: #004d40;
+            text-decoration: none;
+            /* removes underline from link */
+        }
+
+
+        .feature-card h3 {
+            margin-top: 0;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+            background: linear-gradient(135deg, #80deea, #26c6da);
+            color: #ffffff;
+        }
+
+        /* Centered Home Button */
+        .home-btn-container {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .home-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #e0f0ff;
+            color: #0077ff;
+            font-weight: bold;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .home-btn:hover {
+            background: #ffffff;
+            color: #004bb5;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="course-plan.html">Course Plan</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h2 style="color:#f0f8ff; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); margin-bottom: 40px;">Why Choose E-Learning?
+        </h2>
+        <div class="features">
+            <a href="flexible-learning.html" class="feature-card">
+                <h3>Flexible Learning</h3>
+                <p>Learn at your own pace and schedule courses around your life.</p>
+            </a>
+
+            <a href="instructors.html" class="feature-card">
+                <h3>Expert Instructors</h3>
+                <p>Learn from industry professionals with real-world experience.</p>
+            </a>
+
+            <a href="certificates.html" class="feature-card">
+                <h3>Certificates</h3>
+                <p>Get recognized certificates after completing each course.</p>
+            </a>
+
+            <a href="interactive.html" class="feature-card">
+                <h3>Interactive Content</h3>
+                <p>Engaging videos, quizzes, and projects for effective learning.</p>
+            </a>
+        </div>
+    </section>
+
+    <div class="home-btn-container">
+        <a href="main.html" class="home-btn">Back to Home</a>
+    </div>
+</body>
+
+</html>

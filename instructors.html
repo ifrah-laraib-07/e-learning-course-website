@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Instructors | E-Learning</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #f0f8ff;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        .instructors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .instructor-card {
+            background: rgba(72, 79, 85, 0.6); /* dark semi-transparent theme */
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .instructor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .avatar-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: block;
+            object-fit: cover;
+            border: 3px solid #FFD700; /* golden border for theme accent */
+        }
+
+        h3 {
+            margin: 10px 0;
+            color: #FFD700;
+        }
+
+        p {
+            font-size: 0.95em;
+            line-height: 1.5;
+            color: #f0f8ff;
+        }
+
+        .btn-back-container {
+            margin-top: 50px;
+        }
+
+        .btn-back {
+            display: inline-block;
+            padding: 12px 30px;
+            background: rgba(72, 79, 85, 0.6);
+            color: #f0f8ff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-back:hover {
+            background: rgba(72, 79, 85, 0.8);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: #f0f8ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            font-size: 0.95em;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Meet Our Experts</h1>
+
+        <div class="instructors-grid">
+            <div class="instructor-card">
+                <img src="janedoe.jpg" alt="Jane Doe" class="avatar-img">
+                <h3>Jane Doe</h3>
+                <p><strong>Web Development Lead</strong></p>
+                <p>10+ years of experience in Full Stack Development. Ex-Google Engineer.</p>
+            </div>
+
+            <div class="instructor-card">
+                <img src="alexsmith.jpg" alt="Alex Smith" class="avatar-img">
+                <h3>Alex Smith</h3>
+                <p><strong>Data Science Expert</strong></p>
+                <p>PhD in AI. Passionate about making complex data concepts easy to understand.</p>
+            </div>
+
+            <div class="instructor-card">
+                <img src="pythonexpert.jpg" alt="Michael Ross" class="avatar-img">
+                <h3>Michael Ross</h3>
+                <p><strong>Python Guru</strong></p>
+                <p>Author of "Python for Everyone". Loves teaching beginners the power of code.</p>
+            </div>
+        </div>
+
+        <div class="btn-back-container">
+            <a href="features.html" class="btn-back">Back to Features</a>
+        </div>
+    </div>
+
+    <footer>
+        <div>E-Learning Platform © 2025</div>
+        <div>Contact: info@elearning.com</div>
+    </footer>
+
+</body>
+
+</html>

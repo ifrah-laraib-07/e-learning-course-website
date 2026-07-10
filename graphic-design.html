@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Designing | E-Learning</title>
+    <style>
+        body {
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .course-detail-card {
+            background: linear-gradient(135deg, #ffffff, #fff0f5);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .course-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #0077ff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .syllabus {
+            text-align: left;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        .syllabus li {
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        .btn-register {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: #0077ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn-register:hover {
+            background-color: #005bbb;
+        }
+
+        .btn-back {
+            display: block;
+            margin-top: 40px;
+            color: #f0f8ff;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: #f0f8ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            font-size: 0.95em;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="course-detail-card">
+            <img src="graphicpic.jpg" alt="Graphic Designing" class="course-img">
+            <h1>Graphic Designing</h1>
+            <p>Unleash your creativity with our Graphic Designing course. Learn to create stunning visuals for brands,
+                social media, and more using industry-standard tools.</p>
+
+            <h3>What you'll learn:</h3>
+            <ul class="syllabus">
+                <li>Design Theory & Color Psychology</li>
+                <li>Mastering Canva for Quick Designs</li>
+                <li>Photoshop Essentials</li>
+                <li>Logo & Branding Creation</li>
+                <li>Social Media Graphics</li>
+            </ul>
+
+            <p><strong>Duration:</strong> 3 Weeks | <strong>Level:</strong> Beginner</p>
+
+            <a href="register.html" class="btn-register">Register for Course</a>
+        </div>
+
+        <a href="main.html" class="btn-back">← Back to Home</a>
+    </div>
+
+    <footer>
+        <div>E-Learning Platform © 2025</div>
+        <div>Contact: info@elearning.com</div>
+    </footer>
+
+</body>
+
+</html>

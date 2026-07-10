@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Learning | E-Learning</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .content-card {
+            background: url('yeah.jpg');
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            color: #333;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #444;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        li {
+            margin-bottom: 15px;
+        }
+
+        .btn-back {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #0077ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-back:hover {
+            background: #005bbb;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: #f0f8ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            font-size: 0.95em;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="content-card">
+            <h1>Flexible Learning</h1>
+            <p>Education that adapts to your life, not the other way around.</p>
+
+            <ul>
+                <li><strong>Learn Anytime:</strong> Access course materials 24/7.</li>
+                <li><strong>Learn Anywhere:</strong> Study from your laptop, tablet, or phone.</li>
+                <li><strong>Self-Paced:</strong> No strict deadlines. You set the speed.</li>
+                <li><strong>Lifetime Access:</strong> Revisit lessons whenever you need a refresh.</li>
+            </ul>
+
+            <p>Whether you are a student, a working professional, or simply curious, our platform allows you to grow at
+                your own convenience.</p>
+
+            <a href="features.html" class="btn-back">Back to Features</a>
+        </div>
+    </div>
+
+    <footer>
+        <div>E-Learning Platform © 2025</div>
+        <div>Contact: info@elearning.com</div>
+    </footer>
+
+</body>
+
+</html>

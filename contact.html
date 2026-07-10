@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - E-Learning Platform</title>
+
+    <style>
+        /* Global Styles */
+        body {
+            background-image: url('picture.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #f0f8ff;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-logo {
+            color: #f0f8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: #f0f8ff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Page Header */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .contact-section {
+            background:
+                linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('contactuspic.jpg') center/cover no-repeat;
+            padding: 60px 20px;
+            border-radius: 15px;
+            max-width: 1200px;
+            margin: 40px auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            color: #f0f8ff;
+        }
+
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(245, 238, 230, 0.85);
+            padding: 30px 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            color: #1a2a6c;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background: #0077ff;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #005fd1;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: #f0f8ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            font-size: 0.95em;
+            flex-wrap: wrap;
+        }
+
+        footer div {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">E-Learning</div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="course-plan.html">Course Plan</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header>
+        <h1>Contact Us</h1>
+        <p>Have questions or suggestions? We'd love to hear from you!</p>
+    </header>
+
+    <!-- Get In Touch Section -->
+    <section class="section contact-section">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3 style="font-size:26px; margin-bottom:20px;">Let's Talk</h3>
+                <p style="font-size:16px; line-height:1.6; margin-bottom:20px;">
+                    Have questions about our courses? We're here to help you start your journey.
+                </p>
+                <p style="font-size:16px; margin-bottom:10px;">📍 123 Learning Ave, Tech City, NY</p>
+                <p style="font-size:16px; margin-bottom:10px;">📧 support@elearn.com</p>
+                <p style="font-size:16px; margin-bottom:10px;">📞 +1 (555) 123-4567</p>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" name="name" id="name" required>
+                    <input type="email" placeholder="Your Email" name="email" id="email" required>
+                    <textarea placeholder="Your Message" name="message" id="message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>E-Learning Platform © 2025</div>
+        <div>Contact: info@elearning.com</div>
+    </footer>
+
+    <!-- JavaScript for Alert -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !message) {
+                alert("⚠️ Please fill in all fields!");
+                return;
+            }
+
+            alert(`✅ Message Sent Successfully!\n\nName: ${name}\nEmail: ${email}\nMessage: ${message}`);
+
+            // Optional: reset the form
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
