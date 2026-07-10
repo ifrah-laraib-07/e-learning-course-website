@@ -2,18 +2,20 @@
 
 ## Overview
 
-This repository contains a responsive front-end website developed for an e-learning platform using HTML and CSS. The project demonstrates webpage layout design, responsive styling, and user-friendly interface development.
+This repository contains a responsive multi-page e-learning website developed using HTML and CSS. The project was created as part of my BS Bioinformatics coursework to strengthen front-end web development skills and demonstrate the design of an educational platform.
 
 ---
 
 ## Features
 
-- Responsive webpage layout
-- Course information sections
-- Navigation menu
-- Clean and organized design
-- HTML5 semantic structure
-- CSS styling
+- Multi-page website structure
+- Course catalog pages
+- Instructor profiles
+- Registration page
+- Contact page
+- Course planning section
+- Responsive layout using CSS
+- User-friendly navigation
 
 ---
 
@@ -26,9 +28,9 @@ This repository contains a responsive front-end website developed for an e-learn
 
 ## Project Structure
 
-- HTML files
+- HTML pages
 - CSS stylesheet
-- Images and other assets (if applicable)
+- Images and GIF assets
 
 ---
 
@@ -36,25 +38,26 @@ This repository contains a responsive front-end website developed for an e-learn
 
 Through this project, I learned:
 
-- Structuring web pages using HTML
+- Building multi-page websites using HTML
 - Styling web pages with CSS
-- Responsive web design principles
 - Organizing front-end project files
+- Creating intuitive website navigation
+- Designing educational web interfaces
 
 ---
 
 ## Future Improvements
 
-Future versions may include:
+Future enhancements may include:
 
 - JavaScript interactivity
 - User authentication
-- Course search functionality
 - Backend integration
 - Database connectivity
+- Responsive improvements for additional devices
 
 ---
 
 ## Disclaimer
 
-This project was developed as part of my BS Bioinformatics coursework to strengthen front-end web development skills.
+This project was developed as part of my BS Bioinformatics coursework for educational purposes.
